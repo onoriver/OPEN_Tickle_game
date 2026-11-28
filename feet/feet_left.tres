@@ -1,0 +1,95 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bmpx4osl6x8ko"]
+
+[ext_resource type="Texture2D" uid="uid://ccqy4qakv0xys" path="res://asset_zoey/feet/feet_idle.png" id="1_hfut8"]
+[ext_resource type="Texture2D" uid="uid://3fdyr07pngmc" path="res://asset_zoey/feet/feet_idle_oiled.png" id="2_58sog"]
+[ext_resource type="Texture2D" uid="uid://8vo4txqt8bmx" path="res://asset_zoey/feet/ANIM_1_TICKLE_oiled/0001.png" id="3_7m1ec"]
+[ext_resource type="Texture2D" uid="uid://crdyfyfv5jou3" path="res://asset_zoey/feet/ANIM_1_TICKLE/0001.png" id="3_ruajg"]
+[ext_resource type="Texture2D" uid="uid://5p85nx5k7rve" path="res://asset_zoey/feet/ANIM_1_TICKLE_oiled/0002.png" id="4_16ghd"]
+[ext_resource type="Texture2D" uid="uid://cc7lkftpx2y5j" path="res://asset_zoey/feet/ANIM_1_TICKLE/0002.png" id="4_tjgv3"]
+[ext_resource type="Texture2D" uid="uid://dsnel8i832g7v" path="res://asset_zoey/feet/ANIM_1_TICKLE/0003.png" id="5_06ysm"]
+[ext_resource type="Texture2D" uid="uid://cqx4ibkvll5ld" path="res://asset_zoey/feet/ANIM_1_TICKLE_oiled/0003.png" id="5_ctqpq"]
+[ext_resource type="Texture2D" uid="uid://2l2godfhj7s7" path="res://asset_zoey/feet/ANIM_1_TICKLE/0004.png" id="6_aqwfm"]
+[ext_resource type="Texture2D" uid="uid://ms00o2l6jaoi" path="res://asset_zoey/feet/ANIM_1_TICKLE_oiled/0004.png" id="6_nf7yv"]
+[ext_resource type="Texture2D" uid="uid://v3pfkb71ug1r" path="res://asset_zoey/feet/toes_tied/normal.png" id="11_06ysm"]
+[ext_resource type="Texture2D" uid="uid://b2ny1nivqfrd2" path="res://asset_zoey/feet/toes_tied/oiled.png" id="12_aqwfm"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hfut8")
+}],
+"loop": 0,
+"name": &"idle_1",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_58sog")
+}],
+"loop": 0,
+"name": &"idle_1_oiled",
+"speed": 24.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_ruajg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tjgv3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_06ysm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_aqwfm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_06ysm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_tjgv3")
+}],
+"loop": 0,
+"name": &"tickle_1",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_7m1ec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_16ghd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ctqpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_nf7yv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ctqpq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_16ghd")
+}],
+"loop": 0,
+"name": &"tickle_1_oiled",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_06ysm")
+}],
+"loop": 0,
+"name": &"toes_tied_normal",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_aqwfm")
+}],
+"loop": 0,
+"name": &"toes_tied_oiled",
+"speed": 5.0
+}]
